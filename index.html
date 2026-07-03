@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Visual Arithmetic Lab — Constructivist Mathematics Laboratory</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Kalam:wght@400;700&family=Patrick+Hand&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Top Navigation & Global Controls -->
+  <header class="top-header">
+    <div class="brand">
+      <div class="brand-icon">÷</div>
+      <h1 class="brand-title">Visual Arithmetic Lab</h1>
+    </div>
+    <div class="header-controls">
+      <button id="btn-toggle-sound" class="btn-control" title="Toggle Tactile Sound Effects">
+        <span>🔊 Sound: ON</span>
+      </button>
+      <button id="btn-toggle-abstract" class="btn-control" title="Toggle bundle corner labels between real counts and 1">
+        <span>📦 Abstraction: Real Counts</span>
+      </button>
+      <button id="btn-reset-progress" class="btn-control" title="Reset saved progress">
+        <span>🔄 Reset Progress</span>
+      </button>
+    </div>
+  </header>
+
+  <!-- Main Workspace Layout -->
+  <div class="app-container">
+    <!-- Sidebar Navigation -->
+    <nav class="sidebar" id="sidebar-nav">
+      <!-- Nav items injected by app.js registry -->
+    </nav>
+
+    <!-- Active Module Display Container -->
+    <main class="main-content" id="module-container">
+      <!-- Module HTML rendered dynamically -->
+    </main>
+  </div>
+
+  <!-- Global Whiteboard "Rough Work" Side Drawer (used by Addition, Subtraction, Multiplication, Division, Divisibility-by-9) -->
+  <button id="rough-drawer-tab" class="rough-drawer-tab" title="Open Math Rough Work">
+    <span class="rough-drawer-tab-icon">🧮</span>
+    <span class="rough-drawer-tab-label">Rough&nbsp;Work</span>
+  </button>
+  <div id="rough-drawer-backdrop" class="rough-drawer-backdrop hidden"></div>
+  <aside id="rough-drawer" class="rough-drawer hidden" role="dialog" aria-labelledby="rough-drawer-title">
+    <div class="rough-drawer-header">
+      <h3 id="rough-drawer-title">🧮 Mathematics Rough Work</h3>
+      <button id="rough-drawer-close" class="btn-control" title="Close (Esc)">✕ Close</button>
+    </div>
+    <div id="rough-drawer-body" class="rough-drawer-body whiteboard"></div>
+  </aside>
+
+  <script src="app.js"></script>
+</body>
+</html>
